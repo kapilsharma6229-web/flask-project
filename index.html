@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Backhand | Creative Home</title>
+  <style>
+    :root { --bg: #0f172a; --card: #111827; --text: #e2e8f0; --muted: #94a3b8; --accent: #38bdf8; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: linear-gradient(135deg, #111827 0%, #0f172a 100%); color: var(--text); min-height: 100vh; }
+    .page { width: min(1100px, 92vw); margin: 0 auto; padding: 1.25rem; }
+    .hero { background: radial-gradient(ellipse at top, rgba(56, 189, 248, 0.2), transparent 50%), #111827; border: 1px solid rgba(255,255,255,.08); border-radius: 18px; padding: 2rem; margin-top: 1rem; box-shadow: 0 10px 40px rgba(0,0,0,.35); }
+    .hero h1 { margin: 0; font-size: clamp(2rem, 6vw, 3.4rem); letter-spacing: -0.02em; line-height: 1.1; }
+    .hero p { color: var(--muted); max-width: 55ch; font-size: 1.05rem; }
+    .label { font-size: 0.76rem; letter-spacing: .18em; text-transform: uppercase; color: #93c5fd; margin-bottom: .6rem; font-weight: 700; }
+    .nav { margin-top: 1.4rem; display: flex; flex-wrap: wrap; gap: .6rem; }
+    .nav a { color: #dbeafe; text-decoration: none; background: #1f2937; border: 1px solid #334155; border-radius: 8px; padding: .45rem .85rem; transition: all .2s ease; }
+    .nav a:hover { background: #0ea5e9; color: #0f172a; border-color: #0ea5e9; }
+    .cards { margin-top: 1.6rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    .card { border-radius: 12px; background: rgba(15, 23, 42, 0.88); border: 1px solid rgba(148, 163, 184, 0.2); padding: 1rem; transition: transform .15s ease, border-color .15s ease; }
+    .card:hover { transform: translateY(-2px); border-color: #38bdf8; }
+    .card h3 { margin: 0 0 .3rem; color: #e0f2fe; }
+    .card p { margin: 0; color: #cbd5e1; font-size: .95rem; }
+    .footer { margin-top: 2rem; text-align: center; color: #94a3b8; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <section class="hero">
+      <div class="label">Backhand Project</div>
+      <h1>Build your Flask templates faster with a modern starter page.</h1>
+      <p>Use this homepage as a creative launch pad for your website. Navigate to your other pages quickly with the links below and customize content with your own brand style.</p>
+      <div class="nav">
+        <a href="/about">About</a>
+        <a href="/from">Form</a>
+        <a href="/submit" style="pointer-events:none; opacity:.6;">Submit (POST)</a>
+      </div>
+      <div class="cards">
+        <article class="card"><h3>Fast Backend</h3><p>Your Flask backend in `app.py` is already ready to serve these templates.</p></article>
+        <article class="card"><h3>Reusable Design</h3><p>Use the card style and responsive layout as a base across your app.</p></article>
+        <article class="card"><h3>Deploy Easily</h3><p>Run `python app.py` and open `http://127.0.0.1:5000/` to preview instantly.</p></article>
+      </div>
+    </section>
+    <div class="footer">Made with Flask • backhand</div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact • Backhand</title>
+  <style>
+    :root { --bg: #070b1e; --panel: #0f172a; --text: #e2e8f0; --muted: #94a3b8; --accent: #38bdf8; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: radial-gradient(circle at top, #1e293b 0%, #0b1120 48%, #020617 100%); color: var(--text); }
+    .page { width: min(980px, 92vw); margin: 0 auto; padding: 1.2rem; }
+    .card { border-radius: 16px; border: 1px solid rgba(148, 163, 184, .25); background: linear-gradient(180deg, rgba(15, 23, 42, .95), rgba(15, 23, 42, .88)); padding: 1rem 1.2rem; box-shadow: 0 14px 35px rgba(0,0,0,.4); }
+    .title { margin-top: 0; }
+    h1 { margin: .1rem 0 .35rem; font-size: clamp(1.6rem, 5vw, 2.6rem); }
+    p { color: #cbd5e1; margin-top: 0; }
+    .grid { display: grid; gap: 1rem; grid-template-columns: 1.1fr .9fr; margin-top: 1.2rem; }
+    .help { background: #111827; border: 1px solid rgba(148,163,184,.2); border-radius: 12px; padding: 1rem; }
+    .help h3 { margin: 0 0 .4rem; }
+    .help p { margin: 0; color: #cbd5e1; }
+    form { display: grid; gap: .7rem; }
+    label { font-weight: 600; font-size: .9rem; margin-bottom: .2rem; display: block; }
+    input, textarea { width: 100%; border-radius: 8px; border: 1px solid #334155; background: #0b1226; color: #e2e8f0; padding: .58rem .6rem; }
+    textarea { min-height: 110px; resize: vertical; }
+    .actions { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .5rem; margin-top: .6rem; }
+    button { border: none; border-radius: 8px; background: var(--accent); color: #0f172a; font-size: .95rem; font-weight: 700; padding: .55rem 1rem; cursor: pointer; }
+    a { color: #93c5fd; text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    @media (max-width: 720px) { .grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div style="margin-bottom: 1rem; display:flex; gap:.7rem; flex-wrap:wrap;">
+      <a href="/" style="color:#dbeafe; text-decoration:none; background:#1f2937; border:1px solid #334155; border-radius:8px; padding:.35rem .65rem;">Home</a>
+      <a href="/about" style="color:#dbeafe; text-decoration:none; background:#1f2937; border:1px solid #334155; border-radius:8px; padding:.35rem .65rem;">About</a>
+      <a href="/from" style="color:#dbeafe; text-decoration:none; background:#1f2937; border:1px solid #334155; border-radius:8px; padding:.35rem .65rem;">Form</a>
+      <a href="/contact" style="color:#dbeafe; text-decoration:none; background:#1f2937; border:1px solid #334155; border-radius:8px; padding:.35rem .65rem;">Contact</a>
+    </div>
+    <div class="card">
+      <p class="eyebrow" style="font-size:.72rem; letter-spacing:.14em; text-transform:uppercase; color:#93c5fd; margin:0 0 .4rem;">Contact Backhand</p>
+      <h1>Say hello</h1>
+      <p>Use this contact form to send quick feedback, ask questions, or connect with your project team.</p>
+      <div class="grid">
+        <div class="help">
+          <h3>How To Reach Us</h3>
+          <p><strong>Email:</strong> hello@backhand.dev</p>
+          <p><strong>Phone:</strong> +1 (555) 123-4567</p>
+          <p><strong>Office:</strong> Remote-first creative team</p>
+        </div>
+        <form action="/submit" method="post" aria-label="Contact form">
+          <div>
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required placeholder="Your name">
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required placeholder="you@example.com">
+          </div>
+          <div>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required placeholder="Tell us what you need..."></textarea>
+          </div>
+          <div class="actions">
+            <button type="submit">Send Message</button>
+            <a href="/">Back Home</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
